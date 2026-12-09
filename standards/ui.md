@@ -2,6 +2,8 @@
 
 Inspect the existing framework and widgets before changing UI. Choose only useful
 contracts from [components](ui-components.md); charts use [charts](charts.md).
+For button feedback, confirmation gestures and action menus, read the selected
+[button microinteraction contracts](button-microinteractions.md).
 If `ui-bausteine` is installed, use it for implementation and flow verification;
 otherwise apply these portable contracts with existing native controls.
 Keep calm surfaces, alignment, a targeted accent and at most one emphasized main

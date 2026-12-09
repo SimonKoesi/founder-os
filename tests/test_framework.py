@@ -122,7 +122,8 @@ class Framework(unittest.TestCase):
         # Restore prior metadata and bind the old release: deliberate rollback.
         shutil.copyfile(result['backup'], self.project / '.founder/project.json')
         fw.update(self.project, ROOT, bind=True)
-        self.assertEqual(fw.status(self.project)['framework']['version'], '1.0.0')
+        self.assertEqual(fw.status(self.project)['framework']['version'],
+                         fw.read_json(ROOT / 'framework.json')['version'])
 
     def test_schema_mismatch_and_state_errors(self):
         fw.bootstrap(self.args())

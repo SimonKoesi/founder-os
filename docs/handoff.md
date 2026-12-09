@@ -1,4 +1,12 @@
-# Handoff — Founder OS 1.0.0
+# Handoff — Founder OS 1.0.1
+
+2026-12-09: Integrated the user-supplied Button_Microinteractions.pdf as eleven
+optional contracts in standards/button-microinteractions.md, linked from ui.md.
+No PDF artwork or implementation code copied. Framework version is 1.0.1;
+existing project pins and installed releases remain unchanged. Validation passed;
+unittest discovery ran 43 tests, 42 passed and one Windows symlink test skipped
+for unavailable privilege. No consuming product UI was exercised. Next: consuming
+projects explicitly preview/apply a framework update when these rules are needed.
 
 Completed: recursive source discovery, 33-file source-to-target mapping, modular
 Codex architecture, 16 domain skills, 17 workflows, five project profiles, four

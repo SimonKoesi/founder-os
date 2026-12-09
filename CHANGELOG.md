@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 — 2026-12-09
+
+Integrated the eleven patterns from the user-supplied Button_Microinteractions.pdf
+as optional button interaction contracts linked from the UI standard. Added real
+operation states, accessible confirmation alternatives, recovery and motion/material
+fallback checks. No external animation library or PDF artwork is bundled. Existing
+projects keep their framework pin until an explicit update.
+
 ## 1.0.0 — 2026-11-27
 
 First Codex-native framework: migrated eleven business methods and four tested
