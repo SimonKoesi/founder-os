@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2 — 2026-12-11
+
+Added situational palette selection and color/theme implementation guidance linked
+from the UI standard, including the 20 user-supplied palettes and 120 exact color
+anchors. Existing project branding takes precedence; no global palette is applied.
+Token generation, theme engines, previews and exports are documented contracts,
+not newly implemented runtime features. Existing project pins remain explicit.
+
 ## 1.0.1 — 2026-12-09
 
 Integrated the eleven patterns from the user-supplied Button_Microinteractions.pdf

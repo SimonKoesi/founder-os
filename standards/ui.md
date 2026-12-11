@@ -1,5 +1,9 @@
 # UI behavior
 
+For color decisions, read [situational palette and theme rules](color-system.md).
+Choose a palette for the actual product, audience, task and brand; there is no
+global default. Preserve existing project themes unless a change is requested.
+
 Inspect the existing framework and widgets before changing UI. Choose only useful
 contracts from [components](ui-components.md); charts use [charts](charts.md).
 For button feedback, confirmation gestures and action menus, read the selected

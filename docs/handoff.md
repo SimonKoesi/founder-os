@@ -1,4 +1,15 @@
-# Handoff — Founder OS 1.0.1
+# Handoff — Founder OS 1.0.2
+
+2026-12-11: Added standards/color-system.md and linked it from the UI entry point.
+The user explicitly chose rules-only integration and situational palette selection.
+Choose for product/audience/task/brand; no global default and no unsolicited
+restyling of existing projects. All 20 palettes and 120 HEX anchors were checked
+against the supplied brief. Theme engines, generated scales, exports and previews
+are implementation contracts, not implemented product features. Framework validation
+passed; 43 tests ran, 42 passed and the Windows symlink test was skipped for
+unavailable privilege. Existing project pins remain unchanged. Next: consuming
+projects preview/apply an explicit framework update and implement only relevant
+color/theme contracts using their existing stack.
 
 2026-12-09: Integrated the user-supplied Button_Microinteractions.pdf as eleven
 optional contracts in standards/button-microinteractions.md, linked from ui.md.
